@@ -1,0 +1,24 @@
+AnonHugePages:         0 kB
+small trial 0: 126.20 ns/load (end=0)
+small trial 1: 126.44 ns/load (end=0)
+small trial 2: 126.66 ns/load (end=0)
+small trial 3: 123.88 ns/load (end=0)
+small trial 4: 125.57 ns/load (end=0)
+AnonHugePages:    131072 kB
+huge trial 0: 112.06 ns/load (end=0)
+huge trial 1: 114.05 ns/load (end=0)
+huge trial 2: 113.60 ns/load (end=0)
+huge trial 3: 114.99 ns/load (end=0)
+huge trial 4: 114.19 ns/load (end=0)
+AnonHugePages:         0 kB
+small trial 0: 127.59 ns/load (end=0)
+small trial 1: 125.17 ns/load (end=0)
+small trial 2: 126.82 ns/load (end=0)
+small trial 3: 127.79 ns/load (end=0)
+small trial 4: 129.13 ns/load (end=0)
+AnonHugePages:    131072 kB
+huge trial 0: 114.47 ns/load (end=0)
+huge trial 1: 113.24 ns/load (end=0)
+huge trial 2: 114.29 ns/load (end=0)
+huge trial 3: 115.60 ns/load (end=0)
+huge trial 4: 112.99 ns/load (end=0)

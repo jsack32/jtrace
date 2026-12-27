@@ -1,0 +1,6 @@
+*.data
+*.data.old
+sequential-access/sequential
+sequential-access/sequential_scalar
+pointer-chasing/pointer_chasing
+working-set-sweep/working_set_sweep
