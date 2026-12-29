@@ -1,0 +1,40 @@
+16_64
+  cycles:u                             1.2020  (counted 100.00% of the time)
+  instructions:u                       7.0029  (counted 100.00% of the time)
+  ic_cache_fill_l2:u                   0.0001  (counted 100.00% of the time)
+  ic_cache_fill_sys:u                  0.0000  (counted 100.00% of the time)
+  ns per 64 B                          0.2781
+  cycles:u                             1.1990  (counted 100.00% of the time)
+  bp_l1_tlb_miss_l2_tlb_hit:u          0.0000  (counted 100.00% of the time)
+  bp_l1_tlb_miss_l2_tlb_miss:u         0.0000  (counted 100.00% of the time)
+  ns per 64 B                          0.2453
+16_1024
+  cycles:u                             1.3300  (counted 100.00% of the time)
+  instructions:u                       7.9462  (counted 100.00% of the time)
+  ic_cache_fill_l2:u                   0.0001  (counted 100.00% of the time)
+  ic_cache_fill_sys:u                  0.0000  (counted 100.00% of the time)
+  ns per 64 B                          0.2719
+  cycles:u                             1.3302  (counted 100.00% of the time)
+  bp_l1_tlb_miss_l2_tlb_hit:u          0.0000  (counted 100.00% of the time)
+  bp_l1_tlb_miss_l2_tlb_miss:u         0.0000  (counted 100.00% of the time)
+  ns per 64 B                          0.2719
+256_64
+  cycles:u                            21.5691  (counted 100.00% of the time)
+  instructions:u                       7.0272  (counted 100.00% of the time)
+  ic_cache_fill_l2:u                   9.1855  (counted 100.00% of the time)
+  ic_cache_fill_sys:u                  0.0003  (counted 100.00% of the time)
+  ns per 64 B                          4.3982
+  cycles:u                            21.8314  (counted 100.00% of the time)
+  bp_l1_tlb_miss_l2_tlb_hit:u          0.0000  (counted 100.00% of the time)
+  bp_l1_tlb_miss_l2_tlb_miss:u         0.0000  (counted 100.00% of the time)
+  ns per 64 B                          4.4374
+256_1024
+  cycles:u                             3.9772  (counted 100.00% of the time)
+  instructions:u                       7.9412  (counted 100.00% of the time)
+  ic_cache_fill_l2:u                   0.9741  (counted 100.00% of the time)
+  ic_cache_fill_sys:u                  0.0000  (counted 100.00% of the time)
+  ns per 64 B                          0.8122
+  cycles:u                             3.9733  (counted 100.00% of the time)
+  bp_l1_tlb_miss_l2_tlb_hit:u          0.0001  (counted 100.00% of the time)
+  bp_l1_tlb_miss_l2_tlb_miss:u         0.0000  (counted 100.00% of the time)
+  ns per 64 B                          0.8113
