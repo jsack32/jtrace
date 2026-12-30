@@ -43,3 +43,7 @@ ns per 64 B is from a separate unsampled run.
   prefetches straight past the jump. Untested. Test: same blocks chained in
   address order.
 - Refills include prefetches, so this does not show whether fetch had to wait.
+
+Correction: the Model 51h manual says to ignore L2TlbMiss when L1TlbMiss is 0.
+L1TlbMiss was 0 on every sample, so applying that rule gives no ITLB misses,
+matching perf stat. The bit is not wrong; we read it without the rule.

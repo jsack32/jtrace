@@ -41,3 +41,35 @@ which suggests it is usable on 44h, but this is not confirmed.
 
 Update: a working-set test found no sign of 1293 on 44h (`../mab-flag/results.md`).
 Do not discard flagged samples on this chip.
+
+## PPR 56569 rev 3.03, Family 19h model 51h (Zen 3 mobile APU)
+
+From https://docs.amd.com/api/khub/documents/pl6ZFPOSOcLQBUlgPjv3jw/content (zip).
+Closest document found to 44h; supersedes the Zen 1 source where both define a field.
+
+- DcMissNoMabAlloc: "The tagged load or store operation hit on an already
+  allocated MAB." (Unexplained: set on >99% of single-chain chase misses.)
+- IbsL2TlbMiss: "Ignore L2TLB miss count if L1TLB miss count is 0."
+- IbsIcMiss: "The instruction fetch missed in the instruction cache." No caveat.
+- DcMissLat and OpDcMissOpenMemReqs: same wording as the Zen 1 manual.
+
+## No public 44h document found (searched 2026-12-28; no need to repeat)
+
+Looked for a PPR or revision guide for Family 19h models 40h-4Fh in: AMD's docs
+portal search, the Internet Archive's index of AMD document URLs, kernel
+bugzilla 206537 (60 attachments), kib.kiev.ua/x86docs and web search. The
+archive query for all of amd.com/content/dam/amd/en/documents/ failed (503); its
+processor-tech-docs subfolders were covered.
+
+## AMD64 APM vol 2 (24593 rev 3.42): applies to every AMD64 chip
+
+https://bugzilla.kernel.org/attachment.cgi?id=306250 , section 13.3
+
+- IBS Fetch Control bits 56 (L2TlbMiss) and 58 (L2Miss) are listed as Reserved:
+  both are model-specific. L1TlbMiss, IcMiss, PhyAddrValid and latency are
+  defined for all chips.
+- Fetch block size and alignment are "implementation-dependent". All our fetch
+  sample addresses on 44h were 64 B aligned.
+- IbsFetchOcMiss (op cache miss) needs L3 miss filtering support, which this chip
+  does not have, so IBS says nothing about the op cache here.
+- The Family 19h optimization guide (56665 rev 3.00) does not mention IBS.
